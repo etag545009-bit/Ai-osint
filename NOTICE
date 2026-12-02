@@ -1,0 +1,66 @@
+Unknown Skill — NOTICE
+======================
+
+This product includes material from four upstream open-source projects.
+
+1. UseOSINT/Skills
+   https://github.com/UseOSINT/Skills
+   License: MIT (LICENSE-UseOSINT-MIT.txt)
+   Included: skills/ (28 SKILL.md trees and their reference/ directories),
+             skills.sh.json, ethics/ETHICS-source-UseOSINT.md
+
+2. smixs/osint-skill
+   https://github.com/smixs/osint-skill
+   License: MIT (LICENSE-smixs-MIT.txt)
+   Included: scripts/ (diagnose, first-volley, merge-volley, run-actor, run_actor.js,
+             apify, perplexity, tavily, exa, jina, parallel, brightdata, mcp-client),
+             references/platforms.md, references/content-extraction.md,
+             references/psychoprofile.md, references/tools.md, assets/dossier-template.md
+   Note: the Apify actor runner (run_actor.js) is itself embedded from
+         github.com/apify/agent-skills under MIT.
+
+3. carlosceja27/osint-agent
+   https://github.com/carlosceja27/osint-agent
+   License: Apache License 2.0 (LICENSE-carlosceja27-Apache2.txt)
+   Included: references/modules.md, references/due-diligence.md,
+             references/source-directory.md, references/monitoring.md,
+             references/remediation.md, references/legal-ethics.md,
+             references/templates.md, references/authority-notes.md,
+             references/report-template.html, references/dd-report-template.html,
+             WEB_CHAT_PROMPT.md
+   Modifications: none to the file contents; files are included as-is. The
+   four-mode router derived from this project is restated in system-prompt.md
+   with attribution and is likewise Apache-2.0.
+
+4. frangelbarrera/osint-agent-skills
+   https://github.com/frangelbarrera/osint-agent-skills
+   License: MIT (LICENSE-frangelbarrera-MIT.txt)
+   Included: knowledge/ (methodologies, domains, techniques, pivot-playbooks),
+             templates/ (reports, investigation-plan, evidence, graphs),
+             tools/ (free-tools.yaml, apis.yaml, cli-tools.yaml, mcp-tools.json,
+             mcp-server.js), ethics/ (legal-frameworks, jurisdiction-rules,
+             code-of-conduct, privacy-guidelines, anti-hallucination, agent-opsec),
+             case-studies/, integrations/, examples/, tests/,
+             agent-config.yaml, package.json, server.json
+   Modifications: system-prompt.md is a substantial derivative — the identity,
+   core principles, anti-hallucination rules, SAT requirements, and reporting
+   standard are extended with material from the other three projects and with
+   new conflict-resolution sections.
+
+ADDITIONAL ATTRIBUTION
+
+- Case studies reference investigations published by Bellingcat, Mandiant,
+  CrowdStrike, CISA and other public-domain sources; citations appear within
+  each case study file.
+- Methodology informed by jivoi/awesome-osint (CC-BY-SA 4.0),
+  lockfale/OSINT-Framework (MIT), sinwindie/OSINT, and laramies/theHarvester
+  (GPLv2) as documented in references/authority-notes.md upstream.
+
+NO WARRANTY
+
+Provided "as is". See LICENSE.
+
+INDEPENDENT ANALYSIS
+
+docs/REPO-ANALYSIS.md is original analysis of the four upstream repositories and
+is not derived from any of them.

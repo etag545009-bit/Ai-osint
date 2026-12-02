@@ -1,0 +1,71 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Start here — full investigations",
+      "description": "Start with useosint — it routes any identifier to the right workflow. The rest run a case end to end: scope gate, collection plan, pivots, sourced report.",
+      "skills": [
+        "useosint",
+        "investigate-anything",
+        "find-anyone",
+        "x-ray-a-company",
+        "recon-a-domain-passively",
+        "hunt-a-handle",
+        "what-an-email-reveals",
+        "whose-number-is-this",
+        "where-was-this-taken",
+        "pattern-of-life-from-socials",
+        "write-the-intel-brief"
+      ]
+    },
+    {
+      "title": "Map infrastructure without touching it",
+      "description": "Everything a domain gives away for free — registration, DNS, forgotten subdomains, exposed services, deleted pages, and code.",
+      "skills": [
+        "who-owns-this-domain",
+        "find-hidden-subdomains",
+        "find-exposed-servers",
+        "read-deleted-pages",
+        "google-like-a-spy",
+        "secrets-in-git-history"
+      ]
+    },
+    {
+      "title": "Put a name to it",
+      "description": "Turn a selector into a real person or a legal entity — brokers, registries, beneficial owners, breach exposure, and the graph that ties them together.",
+      "skills": [
+        "dig-through-data-brokers",
+        "who-really-owns-it",
+        "what-leaked-about-you",
+        "graph-the-network"
+      ]
+    },
+    {
+      "title": "Where and when was this taken",
+      "description": "Metadata, first publication, geolocation from the pixels, and whether the image is real at all.",
+      "skills": [
+        "find-the-original-image",
+        "secrets-in-file-metadata",
+        "geolocate-from-pixels",
+        "is-this-photo-real"
+      ]
+    },
+    {
+      "title": "Follow the money and the movement",
+      "description": "On-chain tracing to the off-ramp where identity attaches, and aircraft and vessels from public transponder feeds.",
+      "skills": [
+        "follow-the-crypto",
+        "track-planes-and-ships"
+      ]
+    },
+    {
+      "title": "Tradecraft — don't get made",
+      "description": "Your attribution surface, research personas that don't leak back to you, and where leaks actually surface.",
+      "skills": [
+        "investigate-without-getting-made",
+        "find-leaks-in-the-wild"
+      ]
+    }
+  ]
+}

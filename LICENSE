@@ -1,0 +1,41 @@
+MIT License
+
+Copyright (c) 2026 Unknown Skill contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+SCOPE NOTE
+
+This repository is a synthesis of four upstream projects. Copyright in the
+respective portions remains with their original authors and is governed by
+their original licenses, reproduced in full in this directory:
+
+  LICENSE-UseOSINT-MIT.txt          — github.com/UseOSINT/Skills           (MIT)
+  LICENSE-smixs-MIT.txt             — github.com/smixs/osint-skill        (MIT)
+  LICENSE-frangelbarrera-MIT.txt    — github.com/frangelbarrera/osint-agent-skills (MIT)
+  LICENSE-carlosceja27-Apache2.txt  — github.com/carlosceja27/osint-agent (Apache-2.0)
+
+Portions derived from carlosceja27/osint-agent (notably references/, the two
+HTML report templates, and the four-mode router) remain under Apache License
+2.0. See NOTICE for the file-level boundary.
+
+Original synthesis material — SKILL.md, system-prompt.md, README.md,
+docs/REPO-ANALYSIS.md, and the conflict-resolution sections — is MIT.
